@@ -347,7 +347,7 @@ dotnet test MCACC.slnx
 - `MCACC_SHOTS=<ordner> dotnet test tests/Mcacc.App.Tests` rendert alle Seiten als PNG.
 - Projektaufbau: `Mcacc.Core` (reine Logik, startet nie Prozesse) · `Mcacc.Platform` (die
   einzige Stelle mit Process, WMI, libc, Keychain und HTTP) · `Mcacc.App` (Avalonia, MVVM).
-- Spezifikation und Plan liegen unter `docs/superpowers/`, die Spike-Fragen in
+- Die Spike-Fragen liegen in
   `docs/spike-checklist.md` und deren Ergebnisse in `docs/spike-results.md`.
 - Ein Release-Build, der aus Rider oder `bin/Release` startet, biegt den Autostart-Eintrag auf sich
   um, bis die installierte Kopie wieder startet; zum Ausprobieren `MCACC_HOME` setzen.
